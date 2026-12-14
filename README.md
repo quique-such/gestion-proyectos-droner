@@ -1,4 +1,4 @@
-# DRÖNER, gestión de un proyecto
+# Gestión de proyectos: DRÖNER
 
 Dirección y planificación de DRÖNER, una startup ficticia de reparto de comida con drones, hecha con Microsoft Project.
 
@@ -12,7 +12,7 @@ Dirección y planificación de DRÖNER, una startup ficticia de reparto de comid
 
 ## En cifras
 
-El plan, hecho en Microsoft Project, va del 3 de febrero al 7 de julio de 2025, con un equipo de 12 personas y 390 días de trabajo en total.
+El plan va del 3 de febrero al 7 de julio de 2025, con un equipo de 12 personas y 390 días de trabajo en total.
 
 | Presupuesto | Importe |
 |---|---|
@@ -27,9 +27,11 @@ El plan, hecho en Microsoft Project, va del 3 de febrero al 7 de julio de 2025, 
 
 El trabajo se desglosa en nueve fases, desde el estudio de mercado hasta las actualizaciones tras el lanzamiento:
 
-![Estructura de desglose del trabajo](docs/edt.jpg)
+<img src="docs/edt.jpg" width="60%" alt="Estructura de desglose del trabajo">
 
-Y el análisis DAFO resume a qué se enfrenta la empresa:
+El diagrama de Gantt de Microsoft Project encadena esas fases en el tiempo:
+
+![Diagrama de Gantt](docs/gantt.jpg)
 
 ![Análisis DAFO](docs/dafo.jpg)
 
